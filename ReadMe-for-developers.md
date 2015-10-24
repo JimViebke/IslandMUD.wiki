@@ -7,7 +7,7 @@ This table looks terrible.
 | name | parent | description |
 | --- | --- | --- |
 | `Character` |  | base class of player characters and all NPC types |
-| **`Player_Character` (`PC`)** | `Character` |  |
+| **`Player_Character`** (**`PC`**) | `Character` |  |
 | `Non_Player_Character` (`NPC`) | `Character`| contains data and methods that are common to NPCs |
 | `Hostile_NPC` | `Non_Player_Character`| parent of all hostile NPC faction types |
 | `Neutral_NPC` | `Non_Player_Character` | parent of all friendly NPC types |
