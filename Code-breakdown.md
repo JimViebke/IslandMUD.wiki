@@ -10,4 +10,6 @@ This table looks terrible.
 | `Hostile_NPC` | | no |  `Non_Player_Character`| contains data and methods that are common to the enemy faction | 
 | `Neutral_NPC` | | no |  `Non_Player_Character` | contains data and methods that are common to friendly NPCs | 
 
-All Character types that can be instantiated are a type of player in the game. All Non_Player_Character types that can be instantiated define an `update()` method. When this is called, the NPC executes one move against the game world.
+All Character types that can be instantiated are a valid type of unit that can appear in the game.
+
+All Non_Player_Character types that can be instantiated define an `update()` method. When this is called, the NPC executes one move against the game world.
