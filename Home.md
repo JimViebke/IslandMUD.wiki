@@ -1,3 +1,3 @@
 **IslandMUD** is a free, open source Multi-User Dimension set on an expansive island in a medieval period. While your fellow players are on your side in your efforts to colonize a world inhabited by scattered pioneers, militants seek to purge this land of all colonists.
 
-View the full readme [here](/IslandMUD/IslandMUD-server/blob/master/readme.md).
+User readme is [here](/IslandMUD/IslandMUD-server/blob/master/readme.md), developer readme is [here](https://github.com/IslandMUD/IslandMUD-server/wiki/ReadMe-for-developers).
