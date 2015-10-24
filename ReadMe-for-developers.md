@@ -8,9 +8,9 @@ This table looks terrible.
 | --- | --- | --- |
 | `Character` |  | base class of player characters and all NPC types |
 | **`Player_Character`** | `Character` |  |
-| `Non_Player_Character` | `Character`| contains data and methods that are common to NPCs |
-| `Hostile_NPC` | `Non_Player_Character`| parent of all hostile NPC faction types |
-| `Neutral_NPC` | `Non_Player_Character` | parent of all friendly NPC types |
+| `Non_Player_Character` | `Character`| contains data and methods that are common to all NPCs |
+| `Hostile_NPC` | `Non_Player_Character`| contains data and methods that are common to all hostile-faction NPCs |
+| `Neutral_NPC` | `Non_Player_Character` | contains data and methods that are common to all neutral NPCs |
 | **`Hostile_NPC_Bodyguard`** | `Hostile_NPC` | protects a given target |
 | **`Hostile_NPC_Fighter`** | `Hostile_NPC` | co-operate in groups to hunt down player characters |
 | **`Hostile_NPC_Worker`** | `Hostile_NPC` | constructs and maintains one enemy settlement each |
