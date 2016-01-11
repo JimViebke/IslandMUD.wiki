@@ -19,6 +19,7 @@ These tables look terrible.
 | --- | --- | --- |
 | `Player_Character` | `Character` |  |
 | `Hostile_NPC_Bodyguard` | `Hostile_NPC` | protects a given target |
+| `Hostile_NPC_Corporal` | `Hostile_NPC` | hunts for player characters |
 | `Hostile_NPC_Fighter` | `Hostile_NPC` | co-operate in groups to hunt down player characters |
 | `Hostile_NPC_Worker` | `Hostile_NPC` | constructs and maintains one enemy settlement each |
 | ... |  |  |
