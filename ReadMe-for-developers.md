@@ -8,7 +8,7 @@ These tables look terrible.
 
 | name | parent | description |
 | --- | --- | --- |
-| `Character` |  | base class of player characters and all NPC types |
+| `Character` | Container | base class of player characters and all NPC types |
 | `Non_Player_Character` | `Character`| contains data and methods that are common to all NPCs |
 | `Hostile_NPC` | `Non_Player_Character`| contains data and methods that are common to all hostile-faction NPCs |
 | `Neutral_NPC` | `Non_Player_Character` | contains data and methods that are common to all neutral NPCs |
