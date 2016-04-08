@@ -13,7 +13,7 @@ These tables look terrible.
 | `Hostile_NPC` | `Non_Player_Character`| contains data and methods that are common to all hostile-faction NPCs |
 | `Neutral_NPC` | `Non_Player_Character` | contains data and methods that are common to all neutral NPCs |
 
-### Directly instantiatable character types
+### Instantiatable character types
 
 | name | parent | description |
 | --- | --- | --- |
