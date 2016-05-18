@@ -6,7 +6,7 @@ These tables look terrible.
 
 ### Base and intermediate character types
 
-| name | parent | description |
+| name | is-a | |
 | --- | --- | --- |
 | `Character` | `Container` | base class of player characters and all NPC types |
 | `Non_Player_Character` | `Character`| contains data and methods that are common to all NPCs |
@@ -15,7 +15,7 @@ These tables look terrible.
 
 ### Instantiatable character types
 
-| name | parent | description |
+| type | is-a | |
 | --- | --- | --- |
 | `Player_Character` | `Character` |  |
 | `Hostile_NPC_Bodyguard` | `Hostile_NPC` | protects a given target, attacking players that come in range |
