@@ -1,4 +1,4 @@
-Some info that may come in handy while exploring the IslandMUD codebase.
+- Building IslandMUD requires a C++14-compliant compiler. VS 15 and g++ 4.9 are known to work.
 
 ***
 
@@ -18,15 +18,17 @@ These tables look terrible.
 | name | parent | description |
 | --- | --- | --- |
 | `Player_Character` | `Character` |  |
-| `Hostile_NPC_Bodyguard` | `Hostile_NPC` | protects a given target |
+| `Hostile_NPC_Bodyguard` | `Hostile_NPC` | protects a given target, attacking players that come in range |
 | `Hostile_NPC_Corporal` | `Hostile_NPC` | hunts for player characters |
-| `Hostile_NPC_Fighter` | `Hostile_NPC` | co-operate in groups to hunt down player characters |
+| `Hostile_NPC_Fighter` | `Hostile_NPC` | co-operate in groups to hunt down player characters (probably obsolete) |
 | `Hostile_NPC_Worker` | `Hostile_NPC` | constructs and maintains one enemy settlement each |
 | ... |  |  |
 
 All types in the second table can appear in the game. All `Non_Player_Character` types that can be instantiated directly provide an `update()` method. When this is called, the NPC executes one "action" against the game world. 
 
 One "action" is the equivalent of a player character typing a command and hitting return.
+
+Bodyguard NPCs coordinate with the NPC to which they've been assigned. Assign one or more to a Worker, and they'll act like guards; assign one or more to a Corporal and they'll act like co-operating soldiers.
 
 ***
 
