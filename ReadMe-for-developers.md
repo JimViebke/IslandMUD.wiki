@@ -2,7 +2,7 @@ This page is under construction and may always be.
 
 ***
 
-**Building IslandMUD** requires a C++14-compliant compiler. VS 15 and g++ 4.9 are known to compile without warnings, and the resulting binaries are known to work on Windows 8.1 and Debian (Raspbian Jesse) respectively.
+Building IslandMUD requires a C++14-compliant compiler. VS 15 and g++ 4.9 are known to compile without warnings, and the resulting binaries are known to work on Windows 8.1 and Debian (Raspbian Jesse) respectively.
 
 ***
 
@@ -34,7 +34,7 @@ Bodyguard NPCs coordinate with the NPC to which they've been assigned. Assign on
 
 ***
 
-All **items that appear in game** derive from the parent Item class.
+All items that appear in game derive from the parent Item class.
 
 From the Item class derives Stackable (raw materials), Equipment (equippable items that work as tools and/or weapons), as well as miscellaneous items such as trees, chests, and tables.
 
