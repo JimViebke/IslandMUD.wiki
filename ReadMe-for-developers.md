@@ -1,4 +1,4 @@
-- Building IslandMUD requires a C++14-compliant compiler. VS 15 and g++ 4.9 are known to work.
+- Building IslandMUD requires a C++14-compliant compiler. VS 15 and g++ 4.9 are known to compile without warnings, and the resulting binaries are known to work on Windows 8.1 and Debian (Raspbian Jesse) respectively.
 
 ***
 
@@ -29,6 +29,12 @@ All types in the second table can appear in the game. All `Non_Player_Character`
 One "action" is the equivalent of a player character typing a command and hitting return.
 
 Bodyguard NPCs coordinate with the NPC to which they've been assigned. Assign one or more to a Worker, and they'll act like guards; assign one or more to a Corporal and they'll act like co-operating soldiers.
+
+***
+
+All objects that players encounter in the game derive from the parent Item class.
+
+From the Item class derives Stackable (raw materials), Equipment (equippable items that work as tools and/or weapons), as well as miscellaneous items such as trees, chests, and tables.
 
 ***
 
