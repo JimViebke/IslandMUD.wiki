@@ -2,7 +2,7 @@ This page is under construction and may always be.
 
 ***
 
-Building IslandMUD requires a C++14-compliant compiler. VS 15 and g++ 4.9 are known to compile without warnings, and the resulting binaries are known to work on Windows 8.1 and Debian (Raspbian Jesse) respectively.
+Building IslandMUD requires a C++14-compliant compiler. VS 15 and g++ 4.9 (-Wall -Werror) are known to compile without warnings, and the resulting binaries are known to work on Windows 8.1 and Debian (Raspbian Jesse) respectively.
 
 ***
 
