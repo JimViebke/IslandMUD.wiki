@@ -8,7 +8,7 @@ Building IslandMUD requires a C++14-compliant compiler. VS 15 and g++ 4.9 (`-Wal
 
 ### Base and intermediate character types
 
-| name | is-a | |
+| type | is-a | |
 | --- | --- | --- |
 | `Character` | `Container` | base class of player characters and all NPC types |
 | `Non_Player_Character` | `Character`| contains data and methods that are common to all NPCs |
