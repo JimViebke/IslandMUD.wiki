@@ -1,5 +1,7 @@
 This document is a work in progress. Any part may change in the future. This document is IslandMUD's spec for blacksmithing.
 
+***
+
 Metals gain and lose heat linearly towards the ambient temperature, rounded up to the nearest unit. Therefore, a hotter fire will not heat an item faster. The ambient temperature is either the air temperature or the temperature of a smelt or bloomery.
 
 Temperature constants in ascending order: AIR_TEMPERATURE < MIN_WORKING_TEMPERATURE < MIN_CARBON_GAIN_TEMPERATURE < MAX_FORGE_TEMPERATURE < MIN_MELTING_TEMPERATURE < MAX_SMELT_TEMPERATURE
