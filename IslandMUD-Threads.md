@@ -1,5 +1,3 @@
-## IslandMUD threads
-
 ### Static threads:
 
 * One waiting for new users to connect
