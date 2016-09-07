@@ -4,7 +4,7 @@
 * One waiting for new users to connect on the map port
 * One main processing thread
 * One thread for NPCs
-* One to dispatch output text and map updates to all users
+* One to dispatch updates to all users
 
 ### Variable threads:
 
