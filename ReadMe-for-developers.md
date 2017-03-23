@@ -38,7 +38,7 @@ All items that appear in game derive from the parent Item class.
 
 From the Item class derives Stackable (raw materials), Equipment (equippable items that work as tools and/or weapons), as well as miscellaneous items such as trees, chests, and tables.
 
-Players (humans and NPCs), tables, chests, and rooms all derive from the `Container` type, providing them the ability to own an inventory.
+Players (humans and NPCs), tables, chests, and rooms all derive from the `Container` type, providing them an inventory.
 
 ***
 
